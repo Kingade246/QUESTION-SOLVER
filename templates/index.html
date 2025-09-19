@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solver Home</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="brand">Solver</div>
+    <div class="container" style="text-align:center;">
+        <h2>Welcome to Solver!</h2>
+        <p>Select a feature below:</p>
+        <div style="display:flex; flex-direction:column; gap:18px; align-items:center; margin-top:32px;">
+            <a href="/login" class="feature-link">🔑 Login</a>
+            <a href="/register" class="feature-link">📝 Register</a>
+            <a href="/questions" class="feature-link">❓ Solve a Question</a>
+            <a href="/ai-solver" class="feature-link">🤖 AI Solver</a>
+            <a href="/progress" class="feature-link">📈 View Progress</a>
+        </div>
+    </div>
+    <script src="/static/js/main.js"></script>
+    <style>
+        .feature-link {
+            display: block;
+            width: 220px;
+            padding: 14px 0;
+            background: linear-gradient(90deg, #2563eb 0%, #38bdf8 100%);
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 500;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(56,189,248,0.12);
+            transition: background 0.2s, transform 0.2s;
+        }
+        .feature-link:hover {
+            background: linear-gradient(90deg, #1e40af 0%, #0ea5e9 100%);
+            transform: scale(1.05);
+        }
+    </style>
+</body>
+</html>
