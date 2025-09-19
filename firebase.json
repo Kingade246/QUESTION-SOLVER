@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "solveng-dc8fe-716e1",
+    "public": "client/dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      { "source": "**", "destination": "/index.html" }
+    ]
+  }
+}
